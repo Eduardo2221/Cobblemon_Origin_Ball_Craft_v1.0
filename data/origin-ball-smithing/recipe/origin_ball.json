@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "cobblemon:upgrade"
+  },
+  "base": [
+      { "item": "cobblemon:ancient_poke_ball" },
+      { "item": "cobblemon:ancient_citrine_ball" },
+      { "item": "cobblemon:ancient_verdant_ball" },
+      { "item": "cobblemon:ancient_azure_ball" },
+      { "item": "cobblemon:ancient_roseate_ball" },
+      { "item": "cobblemon:ancient_slate_ball" },
+      { "item": "cobblemon:ancient_ivory_ball" }
+    ],
+  "addition": {
+    "item": "legendarymonuments:origin_ingot"
+  },
+  "result": {
+    "id": "cobblemon:ancient_origin_ball"
+  }
+}
